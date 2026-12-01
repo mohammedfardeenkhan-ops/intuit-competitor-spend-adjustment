@@ -55,7 +55,7 @@ SELECT
     TRACKER_CHANNEL                                                     AS CHANNEL,
     'QuickBooks'                                                        AS ADVERTISER,
     $M2_PRODUCT                                                         AS PRODUCT,
-    'Intuit Actuals'                                                    AS SOURCE,
+    'Online'                                                            AS SOURCE,
     SUM(MEDIA_SPEND)                                                    AS SPEND,
     SUM(IMPRESSIONS)                                                    AS IMPRESSIONS,
     COUNT(DISTINCT PUBLISHER)                                           AS PUBLISHERS
